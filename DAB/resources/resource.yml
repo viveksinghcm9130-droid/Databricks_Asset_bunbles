@@ -1,0 +1,12 @@
+resources:
+  jobs:
+    Asset_bundle_job:
+      name: Asset_bundle_job
+      tasks:
+        - task_key: task_one
+          notebook_task:
+            notebook_path: ../src/jobs/notebook_1.ipynb
+            source: WORKSPACE
+      queue:
+        enabled: true
+      performance_target: PERFORMANCE_OPTIMIZED
