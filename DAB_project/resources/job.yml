@@ -1,0 +1,14 @@
+resources:
+  jobs:
+    first_job_by_asset_bundle:
+      name: first_job_by_asset_bundle
+      tasks:
+        - task_key: first_task
+          notebook_task:
+            notebook_path: ../src/notebooks/ingestion.ipynb
+            base_parameters:
+              Catalog_name: ${var.Catalog_name}
+            source: WORKSPACE
+      queue:
+        enabled: true
+      performance_target: PERFORMANCE_OPTIMIZED
