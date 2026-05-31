@@ -1,0 +1,17 @@
+resources:
+  pipelines:
+    pipeline_dlt_pipline:
+      name: DLT_pipline
+      libraries:
+        - glob:
+            include: ../src/pipeline/New
+              Pipeline 2026-05-31 19:00/transformations/**
+      schema: bronze
+      continuous: false
+      development: false
+      photon: true
+      channel: CURRENT
+      catalog: ${var.Catalog_name}
+      serverless: true
+      root_path: ../src/pipeline/New
+        Pipeline 2026-05-31 19:00
